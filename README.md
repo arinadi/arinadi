@@ -64,11 +64,11 @@ The monkey's paw of my repo list. A new random side project gets thrown at the w
 
 <!-- RANDOM_REPO:START -->
 <p align="center">
-  <a href="https://github.com/arinadi/BelajarAnimasi2DUnity3D">
-    <img src="https://img.shields.io/badge/BelajarAnimasi2DUnity3D-C%23%20%7C%20stars%200%20%7C%20forks%200-0d1117?style=for-the-badge&logo=github&logoColor=00f2ff" alt="BelajarAnimasi2DUnity3D" />
+  <a href="https://github.com/arinadi/AtechAsyncCMS">
+    <img src="https://img.shields.io/badge/AtechAsyncCMS-TypeScript%20%7C%20stars%200%20%7C%20forks%200-0d1117?style=for-the-badge&logo=github&logoColor=00f2ff" alt="AtechAsyncCMS" />
   </a>
 </p>
-<p align="center"><i>belajar membuat unity3d game</i></p>
+<p align="center"><i>No description, only vibes.</i></p>
 <!-- RANDOM_REPO:END -->
 
 ---
