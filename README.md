@@ -64,11 +64,11 @@ The monkey's paw of my repo list. A new random side project gets thrown at the w
 
 <!-- RANDOM_REPO:START -->
 <p align="center">
-  <a href="https://github.com/arinadi/Android-MyLoader">
-    <img src="https://img.shields.io/badge/Android--MyLoader-Java%20%7C%20stars%200%20%7C%20forks%200-0d1117?style=for-the-badge&logo=github&logoColor=00f2ff" alt="Android-MyLoader" />
+  <a href="https://github.com/arinadi/Laravel-Rent-System">
+    <img src="https://img.shields.io/badge/Laravel--Rent--System-misc%20%7C%20stars%200%20%7C%20forks%200-0d1117?style=for-the-badge&logo=github&logoColor=00f2ff" alt="Laravel-Rent-System" />
   </a>
 </p>
-<p align="center"><i>belajar android dicoding</i></p>
+<p align="center"><i>Laravel 5.8, Bootstrap 3, NO Datatable</i></p>
 <!-- RANDOM_REPO:END -->
 
 ---
