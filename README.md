@@ -64,11 +64,11 @@ The monkey's paw of my repo list. A new random side project gets thrown at the w
 
 <!-- RANDOM_REPO:START -->
 <p align="center">
-  <a href="https://github.com/arinadi/Laravel-Catatan-Keuangan">
-    <img src="https://img.shields.io/badge/Laravel--Catatan--Keuangan-PHP%20%7C%20stars%200%20%7C%20forks%200-0d1117?style=for-the-badge&logo=github&logoColor=00f2ff" alt="Laravel-Catatan-Keuangan" />
+  <a href="https://github.com/arinadi/My-termux-widget">
+    <img src="https://img.shields.io/badge/My--termux--widget-Shell%20%7C%20stars%200%20%7C%20forks%200-0d1117?style=for-the-badge&logo=github&logoColor=00f2ff" alt="My-termux-widget" />
   </a>
 </p>
-<p align="center"><i>laravel 5.8, bootstrap 3, NO datatable</i></p>
+<p align="center"><i>No description, only vibes.</i></p>
 <!-- RANDOM_REPO:END -->
 
 ---
