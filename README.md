@@ -64,11 +64,11 @@ The monkey's paw of my repo list. A new random side project gets thrown at the w
 
 <!-- RANDOM_REPO:START -->
 <p align="center">
-  <a href="https://github.com/arinadi/My-proot-debian">
-    <img src="https://img.shields.io/badge/My--proot--debian-misc%20%7C%20stars%200%20%7C%20forks%200-0d1117?style=for-the-badge&logo=github&logoColor=00f2ff" alt="My-proot-debian" />
+  <a href="https://github.com/arinadi/n8n-chatwoot">
+    <img src="https://img.shields.io/badge/n8n--chatwoot-misc%20%7C%20stars%200%20%7C%20forks%200-0d1117?style=for-the-badge&logo=github&logoColor=00f2ff" alt="n8n-chatwoot" />
   </a>
 </p>
-<p align="center"><i>No description, only vibes.</i></p>
+<p align="center"><i>🚀 n8n + Chatwoot + Ngrok (Dockerized Stack)  A lightweigh...</i></p>
 <!-- RANDOM_REPO:END -->
 
 ---
